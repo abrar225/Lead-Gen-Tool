@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="Lead Harvester · Collect business listings and extract structured records.">
+
+[Interface](app.py) · [Collection](step1_collector.py) · [Extraction](step2_extractor.py)
+
 # 📍 Google Maps Lead Harvester
 
 A two-stage Google Maps scraper built with **Streamlit** and **Playwright**.  
