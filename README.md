@@ -89,21 +89,3 @@ python step2_extractor.py "Dentists in Chicago" --headless
 ## ⚠️ Disclaimer
 
 This tool is for **educational and personal use only**. Automated scraping of Google Maps may violate Google's Terms of Service. Use responsibly and at your own risk.
-<!-- [2025-04-16T11:56:14] style: improve formatting and badge alignment -->
-<!-- [2025-06-14T18:12:00] docs(readme): update project documentation and overview -->
-<!-- [2025-06-16T18:57:53] style: improve formatting and badge alignment -->
-<!-- [2025-06-18T16:07:31] style: improve formatting and badge alignment -->
-<!-- [2025-10-01T12:06:43] style: improve formatting and badge alignment -->
-<!-- [2025-11-17T22:07:29] style: improve formatting and badge alignment -->
-<!-- [2025-11-19T19:40:27] style: improve formatting and badge alignment -->
-<!-- [2025-12-09T09:21:22] docs(readme): update project documentation and overview -->
-<!-- [2026-01-07T09:08:28] docs(readme): update project documentation and overview -->
-<!-- [2026-01-08T21:34:54] docs(readme): update project documentation and overview -->
-<!-- [2026-02-17T21:45:55] docs(readme): update project documentation and overview -->
-<!-- [2026-03-01T18:58:41] style: improve formatting and badge alignment -->
-<!-- [2026-04-17T17:50:51] style: improve formatting and badge alignment -->
-<!-- [2026-04-18T16:24:46] style: improve formatting and badge alignment -->
-<!-- [2026-06-10T17:15:23] style: improve formatting and badge alignment -->
-<!-- [2026-06-16T21:12:35] docs(readme): update project documentation and overview -->
-<!-- [2026-06-19T16:05:17] style: improve formatting and badge alignment -->
-<!-- [2026-07-07T12:42:39] style: improve formatting and badge alignment -->
